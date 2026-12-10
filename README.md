@@ -12,5 +12,5 @@ Script em Python desenvolvido para leitura, sanitização e análise de lançame
 
 1. Clone o repositório:
 ```bash
-git clone [https://github.com/SEU-USUARIO/analisador-financeiro-csv.git](https://github.com/SEU-USUARIO/analisador-financeiro-csv.git)
+git clone [https://github.com/Rodrigo-Valerio/analisador-financeiro-csv.git](https://github.com/Rodrigo-Valerio/analisador-financeiro-csv.git)
 cd analisador-financeiro-csv
