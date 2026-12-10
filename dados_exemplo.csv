@@ -1,0 +1,7 @@
+data,descricao,categoria,valor
+2026-12-01,Venda Produto A,Receita,1500.00
+2026-12-02,Compra Insumos,Despesa,320.50
+2026-12-03,Erro de Digitacao,Receita,-100.00
+2026-12-04,,Despesa,85.00
+2026-12-05,Servico Consultoria,Receita,800.00
+2026-12-06,Valor Invalido,Despesa,abc
